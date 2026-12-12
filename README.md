@@ -2,11 +2,15 @@
 
 [在线体验](https://andyzhang666666.github.io/grounded-choice/) · [English](README.en.md) · [作品索引](https://github.com/AndyZhang666666/AndyZhang666666/blob/main/PROJECTS.md)
 
-经验互相矛盾时，哪些建议适用于眼前这个决定？
+**养猫的人都夸这台扫地机，我该相信哪几条？**
+
+选「养猫家庭扫地机器人」，在 6 份模拟材料中点「清空」，只选回 1 份。开始分析，回答关键问题，再进入方案审议。此时页面标出「证据不足 · 探索性方案」，没有确定推荐。恢复材料后，比较哪些分歧重新出现。
+
+川西旅行另有 8 份模拟经验。商品评论也是示例，比价金额需要手填。这里不接入实时搜索或电商平台。**[仅限许可范围内使用](LICENSE)**。
 
 ![有据 · Grounded Choice的实际产品界面](https://andyzhang666666.github.io/assets/work/showcase/grounded-crop.jpg)
 
-## 值得看的设计
+## 依据不足时怎么处理
 
 - 来源、共识、分歧和适用条件放在一起。
 - 硬约束冲突明确标出，不被推荐措辞掩盖。
@@ -23,7 +27,7 @@
 <details>
 <summary>展开实现、模型与验证记录</summary>
 
-**[在线体验](https://andyzhang666666.github.io/grounded-choice/)** · [个人网站](https://andyzhang666666.github.io/) · [原始演示](https://redcoworkdev.xiaohongshu.com/s/qlyd4mf4jp/)
+**[在线体验](https://andyzhang666666.github.io/grounded-choice/)** · [个人网站](https://andyzhang666666.github.io/)
 
 > 本项目为受限使用的个人作品集项目，并非开源项目。详细条款见 [LICENSE](./LICENSE)。
 

@@ -2,11 +2,15 @@
 
 [中文](README.md) · [Project index](https://github.com/AndyZhang666666/AndyZhang666666/blob/main/PROJECTS.en.md) · [Live demo](https://andyzhang666666.github.io/grounded-choice/)
 
-Which advice applies when experiences conflict and personal constraints matter?
+**Cat owners love this vacuum. Which reviews apply to my home?**
+
+Open the robot-vacuum scenario in the Chinese demo. Clear all six fictional sources, select just one, start the analysis, answer the question and compare options. With one source, the result is exploratory and no firm recommendation is made. Restore sources and check which disagreements return.
+
+The trip example has eight fictional sources. Prices are entered manually. There is no live search or shopping feed. **[Restricted use](LICENSE)**.
 
 ![Actual Grounded Choice interface](https://andyzhang666666.github.io/assets/work/showcase/grounded-crop.jpg)
 
-## Product decisions
+## How weak evidence changes the decision
 
 - Keep sources, agreements, disagreements and applicability together.
 - Expose hard-constraint violations instead of hiding them behind a recommendation.
