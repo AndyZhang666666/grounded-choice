@@ -64,6 +64,10 @@ function enter(id) {
   setState({ view: 'import' });
 }
 
+document.addEventListener('keydown',e=>{
+  if(!e.target.matches('.material[role=button]') || e.repeat || !['Enter',' '].includes(e.key))return;
+  e.preventDefault();e.target.click();
+});
 // ---------- 动作分发 ----------
 document.addEventListener('click', (e) => {
   const el = e.target.closest('[data-action]');
@@ -109,9 +113,13 @@ document.addEventListener('click', (e) => {
       break;
 
     case 'toggle-material': {
+      const open=!!el.closest('details')?.open;
       if (s.selected.has(el.dataset.id)) s.selected.delete(el.dataset.id);
       else s.selected.add(el.dataset.id);
       setState({});
+      const next=document.querySelector('.material[data-id="'+el.dataset.id+'"]');
+      if(open && next?.closest('details'))next.closest('details').open=true;
+      next?.focus({preventScroll:true});
       break;
     }
 
@@ -355,3 +363,5 @@ document.addEventListener('keydown', (e) => {
 
 // 初始渲染
 renderApp({ animate: false, scroll: false });
+const trial=new URLSearchParams(location.search);
+if(trial.getAll('v').join()==='1' && trial.getAll('sample').join()==='vacuum')enter('vacuum');
